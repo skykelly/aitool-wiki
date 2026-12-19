@@ -1,0 +1,242 @@
+.nbOpen b {
+  font-size: 12px;
+  border-radius: 20px;
+  background: #ffe6d7;
+  color: #b03912;
+  padding: 3px 7px;
+}
+.kwheading,
+.bookhead,
+.nbTitle,
+.nbFoot,
+.tabs,
+.nbSearch {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.kwheading,
+.nbFoot,
+.nbTitle {
+  justify-content: space-between;
+}
+.manual,
+.record {
+  font-size: 14px;
+  color: #b8411c;
+}
+.observe .record {
+  background: #fff;
+  border: 1px solid #f2c1aa;
+  padding: 7px 10px;
+  border-radius: 22px;
+}
+.book {
+  margin: 0 0 0 auto;
+  padding: 0;
+  border: none;
+  background: #faf9f5;
+  color: var(--ink);
+  width: min(530px, 100vw);
+  max-width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  overflow: auto;
+}
+.book::backdrop {
+  background: #1b231f50;
+}
+.bookinner {
+  min-height: 100%;
+  padding: 0 26px 30px;
+}
+.bookhead {
+  position: sticky;
+  top: 0;
+  background: #faf9f5;
+  padding: 25px 0 19px;
+  z-index: 2;
+}
+.bookhead h2,
+.book h3 {
+  margin: 0;
+}
+.bookhead > svg {
+  color: var(--orange);
+  width: 22px;
+  height: 22px;
+}
+.bookhead button {
+  margin-left: auto;
+  padding: 7px;
+}
+.book input,
+.book textarea,
+.book select,
+.nbSearch {
+  font: inherit;
+  color: inherit;
+  border: 1px solid #dedbd2;
+  background: white;
+  border-radius: 11px;
+  padding: 12px;
+  width: 100%;
+  font-size: 15px;
+}
+.book .nbSearch input {
+  border: 0;
+  padding: 0;
+  outline: none;
+}
+.nbSearch:focus-within {
+  border-color: #d98463;
+}
+.tabs {
+  gap: 17px;
+  margin: 16px 0 18px;
+  border-bottom: 1px solid #e5e2db;
+}
+.tabs button {
+  padding: 6px 0 12px;
+  border-bottom: 2px solid transparent;
+  color: #686660;
+}
+.tabs button[aria-pressed="true"] {
+  color: #bd431b;
+  border-color: var(--orange);
+}
+.book article {
+  background: white;
+  padding: 20px;
+  border: 1px solid #e6e2dc;
+  border-radius: 18px;
+  margin-bottom: 16px;
+}
+.book select {
+  width: auto;
+  font-size: 13px;
+  padding: 6px 10px;
+  background: #faf9f5;
+}
+.book label {
+  display: block;
+  font-weight: 600;
+  margin: 18px 0;
+}
+.book label > * {
+  margin-top: 8px;
+  font-weight: 400;
+}
+.book .nbMeta,
+.nbFoot button {
+  font-size: 13px;
+}
+.nbMeta {
+  margin-top: 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.book .pin {
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+}
+.book blockquote {
+  margin: 16px 0;
+  line-height: 1.55;
+  padding-left: 13px;
+  border-left: 2px solid #ec865d;
+  font-size: 15px;
+}
+.nbFoot {
+  border-top: 1px solid #eeeae3;
+  padding-top: 14px;
+  margin-top: 16px;
+}
+.nbFoot button:last-child {
+  color: #b4431d;
+}
+.nbMemo {
+  white-space: pre-wrap;
+  background: #faf7ef;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 14px;
+}
+.nbSave,
+.nbError {
+  color: white;
+  background: #d94b20;
+  padding: 13px 22px;
+  border-radius: 16px;
+  margin-left: auto;
+}
+.nbSave:hover {
+  background: #ad3916;
+  color: white;
+}
+.nbEmpty {
+  text-align: center;
+  padding: 10vh 15px;
+}
+.nbEmpty svg {
+  width: 32px;
+  height: 32px;
+  margin-bottom: 18px;
+  color: #d85d32;
+}
+.nbEmpty p {
+  margin-top: 10px;
+  font-size: 14px;
+}
+.nbError {
+  position: fixed;
+  bottom: 24px;
+  left: 20px;
+  z-index: 50;
+}
+@media (max-width: 600px) {
+  header {
+    gap: 9px;
+    padding: 0 10px;
+  }
+  header button {
+    font-size: 12px;
+    gap: 3px;
+  }
+  header .new {
+    padding: 8px;
+  }
+  header .logo {
+    font-size: 18px;
+    gap: 4px;
+  }
+  .bookinner {
+    padding: 0 14px 20px;
+  }
+  .kwheading {
+    font-size: 18px;
+  }
+  .manual {
+    font-size: 13px;
+  }
+  .book article {
+    padding: 14px;
+  }
+}
+@media (max-width: 410px) {
+  header > button:not(.logo) svg {
+    display: none;
+  }
+}
+.frame .pin.customPoint {
+  background: #223f54;
+  color: white;
+  border: 2px solid white;
+  display: grid;
+  place-items: center;
+}
+.pin.customPoint[aria-pressed="true"] {
+  outline: 2px solid #223f54;
+}

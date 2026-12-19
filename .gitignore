@@ -1,0 +1,19 @@
+node_modules
+models
+dist
+scratch
+*.png
+*.zip
+.env
+
+# Local workspace and archived planning drafts
+/.agents/
+/.aws/
+/.codex/
+/shared/
+/library-files/
+/Concept_Explorer_*.md
+.env.*
+!.env.example
+# Bundled sketch required by Sketch.jsx
+!/generated_images/exec-47148280-6c74-4684-b569-1b284bdb8aae.png
